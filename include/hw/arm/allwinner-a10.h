@@ -15,6 +15,7 @@
 #include "hw/ssi/allwinner-a10-spi.h"
 #include "hw/gpio/allwinner-gpio.h"
 #include "hw/watchdog/allwinner-wdt.h"
+#include "hw/misc/mmsens.h"
 #include "system/block-backend.h"
 
 #include "target/arm/cpu.h"
@@ -46,6 +47,7 @@ struct AwA10State {
     AWGPIOState gpio;
     AwRtcState rtc;
     AwWdtState wdt;
+    MMSensorState mmsens;
     MemoryRegion sram_a;
     EHCISysBusState ehci[AW_A10_NUM_USB];
     OHCISysBusState ohci[AW_A10_NUM_USB];
