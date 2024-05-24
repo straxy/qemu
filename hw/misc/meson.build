@@ -185,3 +185,4 @@ system_ss.add(when: 'CONFIG_QCOM_QDSP6SS_CLK', if_true: files('qcom-qdsp6ss-clk.
 
 # Mistra custom peripherals
 system_ss.add(files('mmsens.c'))
+system_ss.add(files('i2csens.c'))
